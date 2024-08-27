@@ -7,7 +7,7 @@ M.version = "3.13.3" -- x-release-please-version
 ---@class wk.Opts
 local defaults = {
   ---@type false | "classic" | "modern" | "helix"
-  preset = "classic",
+  preset = "modern",
   -- Delay before showing the popup. Can be a number or a function that returns a number.
   ---@type number | fun(ctx: { keys: string, mode: string, plugin?: string }):number
   delay = function(ctx)
@@ -127,7 +127,7 @@ local defaults = {
     -- set to false to disable all mapping icons,
     -- both those explicitly added in a mapping
     -- and those from rules
-    mappings = true,
+    mappings = false,
     --- See `lua/which-key/icons.lua` for more details
     --- Set to `false` to disable keymap icons from rules
     ---@type wk.IconRule[]|false
@@ -141,30 +141,30 @@ local defaults = {
       Down = " ",
       Left = " ",
       Right = " ",
-      C = "󰘴 ",
-      M = "󰘵 ",
+      C = "Ctrl+",
+      M = "Alt+",
       D = "󰘳 ",
-      S = "󰘶 ",
-      CR = "󰌑 ",
-      Esc = "󱊷 ",
+      S = "Shift+",
+      CR = "Enter",
+      Esc = "Esc",
       ScrollWheelDown = "󱕐 ",
       ScrollWheelUp = "󱕑 ",
-      NL = "󰌑 ",
-      BS = "󰁮",
-      Space = "󱁐 ",
-      Tab = "󰌒 ",
-      F1 = "󱊫",
-      F2 = "󱊬",
-      F3 = "󱊭",
-      F4 = "󱊮",
-      F5 = "󱊯",
-      F6 = "󱊰",
-      F7 = "󱊱",
-      F8 = "󱊲",
-      F9 = "󱊳",
-      F10 = "󱊴",
-      F11 = "󱊵",
-      F12 = "󱊶",
+      NL = "NewLine",
+      BS = "BackSpace",
+      Space = "Space",
+      Tab = "Tab",
+      F1 = "F1",
+      F2 = "F2",
+      F3 = "F3",
+      F4 = "F4",
+      F5 = "F5",
+      F6 = "F6",
+      F7 = "F7",
+      F8 = "F8",
+      F9 = "F9",
+      F10 = "F10",
+      F11 = "F11",
+      F12 = "F12",
     },
   },
   show_help = true, -- show a help message in the command line for using WhichKey
