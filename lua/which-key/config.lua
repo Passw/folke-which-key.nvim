@@ -137,10 +137,11 @@ local defaults = {
     colors = true,
     -- used by key format
     keys = {
-      Up = " ",
-      Down = " ",
-      Left = " ",
-      Right = " ",
+      -- https://askubuntu.com/questions/353911/hitting-arrow-keys-adds-characters-in-vi-editor
+      Up = "↑",
+      Down = "↓",
+      Left = "←",
+      Right = "→",
       C = "Ctrl+",
       M = "Alt+",
       D = "󰘳 ",
